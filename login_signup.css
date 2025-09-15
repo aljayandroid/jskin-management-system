@@ -1,0 +1,107 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body, html {
+  height: 100%;
+  background-color: #16cad6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} 
+
+/* CONTAINER CARD */
+.card-container {
+  width: 950px;
+  height: 570px;
+  display: flex;
+  background: #0bfffff2;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* LEFT SECTION (Image) */
+.brand-section {
+  flex: 7;
+  background: url('picture/loginsignup.jpg') no-repeat center center;
+  background-size: cover;
+}
+
+/* RIGHT SECTION (Login or Sign Up Form) */
+.login-section {
+  flex: 3;
+  padding: 50px 30px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* FORM HEADINGS */
+.login-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #2d2d2d;
+  text-align: center;
+}
+
+/* FORM INPUTS */
+.login-section input[type="text"],
+.login-section input[type="email"],
+.login-section input[type="password"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* CHECKBOX / SHOW PASSWORD */
+.login-section .show-password {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* SUBMIT / BUTTONS */
+.login-section input[type="submit"],
+.login-section input[type="button"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2d3d2a;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-section input[type="submit"]:hover,
+.login-section input[type="button"]:hover {
+  background-color: #3e5239;
+}
+
+/* LINKS & FOOTERS */
+.login-section p {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 20px;
+  color: #2d2d2d;
+}
+
+.login-section p a {
+  color: #2d3d2a;
+  font-weight: 500;
+  text-decoration: none;
+}
